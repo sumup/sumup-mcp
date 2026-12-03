@@ -23,12 +23,6 @@
 				"SUMUP_API_HOST": "https://api-theta.sam-app.ro",
 				"SUMUP_AUTH_HOST": "https://auth-theta.sam-app.ro"
 			},
-			"routes": [
-				{
-					"pattern": "mcp-theta.sam-app.ro",
-					"custom_domain": true
-				}
-			],
 			"durable_objects": {
 				"bindings": [
 					{
@@ -45,12 +39,6 @@
 				"SUMUP_API_HOST": "https://api.sam-app.ro",
 				"SUMUP_AUTH_HOST": "https://auth.sam-app.ro"
 			},
-			"routes": [
-				{
-					"pattern": "mcp.sam-app.ro",
-					"custom_domain": true
-				}
-			],
 			"durable_objects": {
 				"bindings": [
 					{
@@ -67,12 +55,6 @@
 				"SUMUP_API_HOST": "https://api.sumup.com",
 				"SUMUP_AUTH_HOST": "https://auth.sumup.com"
 			},
-			"routes": [
-				{
-					"pattern": "mcp.sumup.com",
-					"custom_domain": true
-				}
-			],
 			"durable_objects": {
 				"bindings": [
 					{
