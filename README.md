@@ -7,6 +7,9 @@
 
 </div>
 
+> [!IMPORTANT]
+> This repository is deprecated. SumUp continues to provide the hosted MCP server at `https://mcp.sumup.com/mcp`. See the [setup guide](https://developer.sumup.com/tools/llms/setup/) to connect your MCP client.
+
 SumUp's [Model Context Protocol (MCP)](https://modelcontextprotocol.io/introduction) server for interactions between large language models (LLMs) and SumUp APIs. The MCP server allows you to connect to SumUp's services from an MCP client (e.g. Cursor, Claude) and use natural language to work with your SumUp account.
 
 This package runs as a Cloudflare Worker and serves the MCP transport for SumUp.
